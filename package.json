@@ -30,7 +30,7 @@
     "astro-icon": "^1.2.0",
     "astro-seo": "^1.2.0",
     "sharp": "^0.35.6",
-    "svelte": "^5.61.0",
+    "svelte": "^5.61.1",
     "tailwindcss": "^3.4.19",
     "vanilla-cookieconsent": "3.3.1"
   },
